@@ -1,0 +1,28 @@
+{
+    "best_model": "Linear SVM",
+    "selection_metric": "fraud_class_f1",
+    "best_fraud_f1": 0.9101796407185628,
+    "dataset_rows_used": 17880,
+    "training_samples": 14304,
+    "testing_samples": 3576,
+    "model_comparison": {
+        "Logistic Regression": {
+            "accuracy": 0.985738255033557,
+            "fraud_precision": 0.8144329896907216,
+            "fraud_recall": 0.9132947976878613,
+            "fraud_f1": 0.8610354223433242
+        },
+        "Multinomial Naive Bayes": {
+            "accuracy": 0.9714765100671141,
+            "fraud_precision": 0.9176470588235294,
+            "fraud_recall": 0.4508670520231214,
+            "fraud_f1": 0.6046511627906976
+        },
+        "Linear SVM": {
+            "accuracy": 0.9916107382550335,
+            "fraud_precision": 0.9440993788819876,
+            "fraud_recall": 0.8786127167630058,
+            "fraud_f1": 0.9101796407185628
+        }
+    }
+}
